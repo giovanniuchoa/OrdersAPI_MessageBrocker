@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="EmailWorker/EmailWorker.csproj" Id="515b0c6d-2461-4806-b482-1cfe59f4d00d" />
+  <Project Path="OrderAPI/OrderAPI.csproj" Id="8586ad7d-886d-4d4f-ab35-b4339aa42442" />
+  <Project Path="Shared/Shared.csproj" Id="f2efe618-70dc-46f8-a4d4-7fa80611f6e9" />
+</Solution>
